@@ -56,4 +56,4 @@ async function loadUsers() {
   }
 }
 // Uncomment below line when running in a browser:
-// loadUsers();
+loadUsers();
