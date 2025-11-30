@@ -1,0 +1,12 @@
+WEEK 11 — BASIC FETCH API
+-------------------------
+• รู้จัก Fetch API และการทำงานแบบ Asynchronous
+• การทำ GET Request
+• ใช้ Promise (.then(), .catch())
+• ใช้ async/await
+• การใช้ response.json()
+• เช็ค response.ok, response.status
+
+ตัวอย่างที่สอน:
+- fetch(url).then()
+- async function fetchData()

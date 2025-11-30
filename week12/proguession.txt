@@ -1,0 +1,13 @@
+WEEK 12 — ADVANCED FETCH API
+----------------------------
+• ส่งข้อมูลด้วย POST
+• แก้ไขข้อมูลด้วย PUT
+• ลบข้อมูลด้วย DELETE
+• จัดการ Error แบบมีโครงสร้าง
+• Integrate กับ DOM (นำข้อมูลไปแสดงบนหน้าเว็บ)
+• การส่ง JSON และ Headers
+
+ใช้จริงในงาน:
+- ฟอร์มส่งข้อมูล
+- CRUD Web Application
+- การทำงานกับ Backend API
